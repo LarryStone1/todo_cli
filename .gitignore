@@ -1,0 +1,21 @@
+# 运行时生成的数据文件
+.todo.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 编辑器临时文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
